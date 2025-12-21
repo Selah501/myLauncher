@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>My Launcher</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 윈도우 경계 리사이즈를 위한 투명 영역 -->
+  <div class="resize-handle top"></div>
+  <div class="resize-handle bottom"></div>
+  <div class="resize-handle left"></div>
+  <div class="resize-handle right"></div>
+  <div class="resize-handle top-left"></div>
+  <div class="resize-handle top-right"></div>
+  <div class="resize-handle bottom-left"></div>
+  <div class="resize-handle bottom-right"></div>
+
+  <div id="launcher-container">
+    <div class="launcher-header" id="drag-handle">
+      <div class="header-left">
+        <div class="drag-indicator" title="드래그하여 이동">⋮⋮</div>
+        <button id="btn-add-app" title="앱 추가">📱</button>
+        <button id="btn-add-url" title="웹사이트 추가">🌐</button>
+      </div>
+      <div class="header-right">
+        <button id="btn-opacity-minus" title="더 투명하게">◐</button>
+        <button id="btn-opacity-plus" title="더 선명하게">◑</button>
+        <button id="btn-size-minus" title="아이콘 축소">−</button>
+        <button id="btn-size-plus" title="아이콘 확대">+</button>
+        <button id="btn-close" title="닫기">✕</button>
+      </div>
+    </div>
+    
+    <div id="apps-container" class="apps-container">
+      <!-- 앱 아이콘들이 동적으로 추가됨 -->
+    </div>
+
+    <!-- 🛡️ 드롭 시 시각적 피드백을 위한 파란 점선 영역 -->
+    <div id="drop-zone" class="drop-zone">
+      <div class="drop-hint">여기로 .exe 파일을 드래그하세요</div>
+    </div>
+  </div>
+
+  <div id="context-menu" class="context-menu">
+    <div class="context-menu-item" id="menu-delete">MyLauncher에서 삭제</div>
+  </div>
+
+  <div id="url-modal" class="modal">
+    <div class="modal-content">
+      <h2>웹사이트 추가</h2>
+      <div class="form-group">
+        <input type="text" id="url-name" placeholder="이름 (예: Google)">
+        <input type="text" id="url-path" placeholder="URL (예: https://www.google.com)">
+      </div>
+      <div class="form-actions">
+        <button id="btn-save-url" class="btn-primary">추가</button>
+        <button id="btn-cancel-url" class="btn-secondary">취소</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-container"></div>
+  <script src="renderer.js"></script>
+</body>
+</html>

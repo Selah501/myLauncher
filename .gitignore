@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.env
+package-lock.json
+verify_stable.js
+test_verify.js
+get_active_window.py
