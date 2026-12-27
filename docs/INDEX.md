@@ -2,7 +2,7 @@
 
 ## 🚀 시작하기
 
-### 1. [README.md](README.md) - 프로젝트 소개
+### 1. [README.md](../README.md) - 프로젝트 소개
 - myLauncher가 무엇인가요?
 - 주요 기능
 - 설치 및 실행 방법
